@@ -84,6 +84,39 @@ export const PROJECTS: Project[] = [
         image: '/project-eduhacks.png',
         link: '',
     },
+    {
+        slug: 'smart-study-books',
+        title: 'Smart Study Books',
+        subtitle: 'AI-Powered Interactive Digital Learning Platform',
+        desc: 'An active AI-driven digital textbook and study platform providing interactive lessons, chapter summaries, and intelligent Q&A for students.',
+        fullDescription:
+            'Smart Study Books is an active digital learning platform transforming traditional textbooks into interactive AI-assisted study tools. High school and university students use Smart Study Books to access curriculum-aligned digital textbooks, generate instant chapter summaries, practice interactive quiz questions, and receive personalized explanations from an embedded AI tutor.',
+        techStack: ['Next.js', 'AI/LLM APIs', 'Python', 'TypeScript', 'NLP', 'Tailwind CSS'],
+        image: '/project-smartstudybooks.png',
+        link: 'https://github.com/Abdu-Pro/Smart-Study-Books.git',
+    },
+    {
+        slug: 'qalbii',
+        title: 'Qalbii Focus',
+        subtitle: 'Distraction-Free Focus & Ambient Audio Platform',
+        desc: 'A web app providing serene ambient soundscapes, Lo-Fi music streams, and pomodoro timers to help students and developers focus without YouTube algorithmic distractions.',
+        fullDescription:
+            'Qalbii (derived from the Oromo and Arabic words for Heart & Mind) is a productivity web application designed to eliminate algorithmic distractions when listening to study music. By decoupling focus audio from YouTube recommendation loops, Qalbii provides a calm environment featuring customizable ambient soundscapes, Lo-Fi music, pomodoro productivity timers, and minimal visual aesthetics.',
+        techStack: ['Next.js', 'React', 'TypeScript', 'Web Audio API', 'Tailwind CSS'],
+        image: '/project-qalbii.png',
+        link: 'https://github.com/Abdu-Pro/qalbii-destruction-free.git',
+    },
+    {
+        slug: 'capp-tracker',
+        title: 'Capp-Tracker',
+        subtitle: 'College Application & Scholarship Deadline Tracker',
+        desc: 'A responsive dashboard for tracking college application milestones, scholarship deadlines, required essay prompts, and document submissions.',
+        fullDescription:
+            'Capp-Tracker is a comprehensive digital dashboard built to simplify the application journey for international university and scholarship candidates. It helps students keep track of upcoming deadlines, organize required recommendation letters and transcripts, log essay prompts, and monitor scholarship applications with visual progress indicators and status badges.',
+        techStack: ['Next.js', 'TypeScript', 'Tailwind CSS', 'LocalStorage API', 'Responsive UI'],
+        image: '/project-capptracker.png',
+        link: 'https://github.com/Abdu-Pro/Capp-Tracker.git',
+    },
 ];
 
 /* ─── Achievements ─────────────────────────────────────────────────── */

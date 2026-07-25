@@ -576,8 +576,8 @@ export default function Home() {
                 className="text-[var(--color-muted)] mb-8"
               >
                 Interested in collaborations, international opportunities, or discussing technical projects? Reach out below or email me directly at{' '}
-                <a href="mailto:abdurahmanberiso@gmail.com" className="text-[var(--color-accent)] font-medium underline">
-                  abdurahmanberiso@gmail.com
+                <a href="mailto:abdurahman.h.beriso@gmail.com" className="text-[var(--color-accent)] font-medium underline">
+                  abdurahman.h.beriso@gmail.com
                 </a>
               </motion.p>
 
