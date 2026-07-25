@@ -28,7 +28,6 @@ export function ThemeProvider({ children }: { children: ReactNode }) {
         const initial = stored ?? (prefersDark ? 'dark' : 'light');
         // eslint-disable-next-line react-hooks/set-state-in-effect
         setTheme(initial);
-        // eslint-disable-next-line react-hooks/set-state-in-effect
         setMounted(true);
     }, []);
 
